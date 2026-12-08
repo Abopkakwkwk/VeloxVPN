@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="VeloxVPN؛ اتصال آزاد، سریع و امن. تجربه‌ای روان از اینترنت بدون مرز.">
+  <title>VeloxVPN — اینترنت، بدون مرز</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b12;--panel:#111521;--muted:#929bad;--text:#f4f6fb;--line:rgba(255,255,255,.09);--a:#8b7cff;--b:#48d9c2;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,system-ui,sans-serif;line-height:1.8;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 8%,rgba(113,91,255,.17),transparent 34%),radial-gradient(ellipse at 10% 45%,rgba(50,205,180,.08),transparent 30%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;letter-spacing:-.6px}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(140deg,#9a8cff,#5d4ce0);box-shadow:0 8px 30px #7160ff45}
+    .logo svg{width:23px}.navlinks{display:flex;gap:34px;color:#aab1c1;font-size:14px}.navlinks a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:13px;font:700 14px Vazirmatn;transition:.25s;cursor:pointer;border:1px solid transparent}
+    .btn-primary{background:linear-gradient(110deg,#8d7cff,#6957ed);box-shadow:0 10px 28px #7866ff35;color:white}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 34px #7866ff55}
+    .btn-ghost{border-color:var(--line);color:#e5e8f1}.btn-ghost:hover{background:#ffffff0b}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px;padding:76px 0 90px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #8b7cff40;border-radius:99px;background:#8b7cff12;color:#c1baff;font-size:12px;font-weight:700}
+    .dot{width:7px;height:7px;border-radius:50%;background:#56e0c6;box-shadow:0 0 12px #56e0c6}
+    h1{font-size:clamp(42px,5.4vw,70px);line-height:1.35;letter-spacing:-2.8px;margin:24px 0 18px;font-weight:900}
+    h1 span{background:linear-gradient(100deg,#b3a9ff 8%,#6fe8d4 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:530px;color:#a5adbd;font-size:17px;line-height:2.2;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .trust{display:flex;align-items:center;gap:17px;margin-top:38px;color:#8f98aa;font-size:12px}.avatars{display:flex;direction:ltr}.avatars i{width:29px;height:29px;border:2px solid var(--bg);border-radius:50%;margin-left:-8px;background:linear-gradient(135deg,#a8a0ff,#4bd7c1)}.avatars i:nth-child(2){background:linear-gradient(135deg,#ffc28b,#a27aff)}.avatars i:nth-child(3){background:linear-gradient(135deg,#70d9ff,#6474e9)}.trust strong{color:#e9edf7}
+    .visual{position:relative;min-height:480px;display:grid;place-items:center}.orb{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8275ff55,transparent 65%);filter:blur(16px)}
+    .globe{position:relative;width:min(390px,85vw);aspect-ratio:1;border-radius:50%;border:1px solid #a69aff35;background:radial-gradient(circle at 34% 28%,#4c438b 0,#24234d 30%,#111827 66%,#0b1019 100%);box-shadow:inset -28px -25px 65px #03050b,0 0 100px #7867ff22;overflow:hidden}
+    .globe:before,.globe:after{content:"";position:absolute;inset:8%;border:1px solid #a99eff40;border-radius:50%;transform:scaleX(.45)}.globe:after{transform:scaleY(.45)}
+    .latitude{position:absolute;left:0;right:0;top:50%;height:1px;background:#b9b1ff35;box-shadow:0 -82px #b9b1ff1c,0 82px #b9b1ff1c}
+    .route{position:absolute;width:72%;height:36%;left:14%;top:32%;border:1px dashed #7ee9d5a0;border-radius:50%;transform:rotate(-25deg)}
+    .pin{position:absolute;width:12px;height:12px;border-radius:50%;background:#72f1d8;box-shadow:0 0 0 8px #72f1d825,0 0 25px #72f1d8;top:29%;left:27%}
+    .pin.p2{top:62%;left:72%;background:#a99bff;box-shadow:0 0 0 8px #a99bff25,0 0 25px #a99bff}
+    .float-card{position:absolute;z-index:2;background:#151b2aeb;border:1px solid #ffffff16;border-radius:17px;padding:15px 18px;box-shadow:0 20px 60px #0008;backdrop-filter:blur(16px)}
+    .float-card small{display:block;color:#929bad;font-size:11px}.float-card strong{font-size:15px}.status{top:14%;right:0}.speed{bottom:14%;left:0;display:flex;align-items:center;gap:12px}.speed-icon{width:38px;height:38px;border-radius:12px;background:#4ad9c21b;color:#65e8d2;display:grid;place-items:center}
+    .section{padding:90px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 46px}.kicker{color:#9e92ff;font-size:12px;font-weight:800;letter-spacing:.5px}.section h2{font-size:clamp(28px,3vw,40px);line-height:1.5;margin:10px 0 12px;letter-spacing:-1px}.section-head p{color:var(--muted);margin:0;font-size:15px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:28px 25px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#151a28b8,#0e121c);transition:.3s}.feature:hover{transform:translateY(-6px);border-color:#8b7cff66;background:#171b2b}
+    .feature-icon{width:48px;height:48px;border-radius:15px;background:#8b7cff19;color:#afa5ff;display:grid;place-items:center;margin-bottom:20px}.feature-icon svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .feature h3{margin:0 0 9px;font-size:17px}.feature p{margin:0;color:#969fb0;font-size:13px;line-height:2.1}
+    .banner{margin:35px 0 90px;padding:48px;border:1px solid #8b7cff38;border-radius:26px;background:radial-gradient(ellipse at 10% 10%,#7664ff26,transparent 50%),linear-gradient(120deg,#17172a,#101824);display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{font-size:29px;margin:0 0 8px}.banner p{margin:0;color:#a2aabc;font-size:14px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#7f899b;font-size:12px}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px}.foot .brand{font-size:16px;color:#e8ebf4}.foot .logo{width:32px;height:32px;border-radius:10px}.foot .logo svg{width:18px}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding:65px 0 55px;gap:25px}.hero-copy{display:flex;align-items:center;flex-direction:column}.lead{font-size:15px}.visual{min-height:420px}.globe{width:330px}.features{grid-template-columns:1fr 1fr}.status{right:7%}.speed{left:7%}.navlinks{gap:17px}}
+    @media(max-width:560px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:72px}.navlinks{display:none}.brand{font-size:18px}.nav>.btn{padding:10px 14px;font-size:12px}.hero{padding-top:55px;min-height:unset}h1{font-size:43px;letter-spacing:-1.8px}.lead{font-size:14px}.actions{justify-content:center;width:100%}.actions .btn{flex:1;padding:12px 10px}.visual{min-height:350px}.globe{width:275px}.orb{width:280px;height:280px}.float-card{padding:11px 13px}.status{top:8%;right:0}.speed{bottom:7%;left:0}.section{padding:65px 0}.features{grid-template-columns:1fr;gap:13px}.feature{padding:23px}.section-head{margin-bottom:30px}.banner{padding:28px 22px;margin:15px 0 65px;flex-direction:column;text-align:center;align-items:stretch}.banner h2{font-size:24px}.foot{flex-direction:column;text-align:center}.trust{margin-top:27px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="VeloxVPN صفحه اصلی"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"/></svg></span>Velox<span style="color:#a99cff;margin-right:-10px">VPN</span></a>
+    <nav class="navlinks"><a href="#features">امکانات</a><a href="#about">درباره ما</a><a href="#start">شروع سریع</a></nav>
+    <a class="btn btn-ghost" href="#start">ورود به دنیای آزاد <span>↗</span></a>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> تجربه‌ای تازه از اینترنت</div>
+        <h1>اینترنت،<br><span>بدون مرز.</span></h1>
+        <p class="lead">با VeloxVPN آزادانه‌تر حرکت کن. تجربه‌ای سریع، امن و ساده برای وقت‌هایی که هیچ محدودیتی نباید جلوی تو را بگیرد.</p>
+        <div class="actions"><a class="btn btn-primary" href="#start">به‌زودی همراهت هستیم <span>←</span></a><a class="btn btn-ghost" href="#features">بیشتر بدان</a></div>
+        <div class="trust"><div class="avatars"><i></i><i></i><i></i></div><span><strong>آزادی بیشتر،</strong> تجربه‌ای روان‌تر</span></div>
+      </div>
+      <div class="visual" aria-label="تصویر گرافیکی کره زمین و مسیر اتصال">
+        <div class="orb"></div><div class="globe"><div class="latitude"></div><div class="route"></div><span class="pin"></span><span class="pin p2"></span></div>
+        <div class="float-card status"><small>وضعیت اتصال</small><strong><span style="color:#67e7d2">●</span> همیشه در حرکت</strong></div>
+        <div class="float-card speed"><span class="speed-icon">↗</span><span><small>تجربه‌ای</small><strong>سریع و روان</strong></span></div>
+      </div>
+    </section>
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="kicker">چرا VELOXVPN؟</span><h2>سادگی در ظاهر، قدرت در تجربه</h2><p>همه‌چیز برای یک تجربه اینترنتی بهتر طراحی شده؛ بدون پیچیدگی‌های اضافه.</p></div>
+        <div class="features">
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>حریم خصوصی در اولویت</h3><p>با رویکردی متمرکز بر امنیت و احترام به حریم خصوصی، آسوده‌تر در اینترنت حرکت کن.</p></article>
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h8l-1 8 11-13h-8l0-7Z"/></svg></div><h3>سرعت بدون دردسر</h3><p>تجربه‌ای روان و ساده؛ طراحی‌شده تا اتصال، تا جای ممکن بی‌دردسر باشد.</p></article>
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9h10m-10 4h6"/></svg></div><h3>ساده در تمام دستگاه‌ها</h3><p>رابطی روشن و قابل‌فهم که استفاده از آن روی موبایل و دسکتاپ راحت است.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" id="about"><div class="banner reveal"><div><span class="kicker">قدم بعدی، با تو</span><h2>آماده‌ای متفاوت وصل شوی؟</h2><p>VeloxVPN در حال آماده‌سازی تجربه‌ای تازه است.</p></div><a class="btn btn-primary" href="#start">با ما همراه شو <span>←</span></a></div></section>
+    <section class="wrap" id="start" style="padding-bottom:85px;text-align:center"><div class="section-head reveal" style="margin-bottom:0"><span class="kicker">VELOXVPN</span><h2>آزادی، فقط یک شروع فاصله دارد.</h2><p>این صفحه نسخه معرفی اولیه برند است؛ راه‌های ارتباطی و جزئیات سرویس بعداً اضافه می‌شوند.</p></div></section>
+  </main>
+  <footer><div class="wrap foot"><a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"/></svg></span>VeloxVPN</a><span>© <span id="year"></span> VeloxVPN — ساخته‌شده برای تجربه‌ای بهتر.</span><a href="#">بازگشت به بالا ↑</a></div></footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
